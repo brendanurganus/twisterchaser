@@ -1,10 +1,10 @@
 {
   "year": 2026,
-  "fetched_utc": "2026-12-11T03:34:07Z",
+  "fetched_utc": "2026-12-12T03:26:23Z",
   "filters": {
     "dropped_not_rated": {
       "EFU (unrated, removed by decision)": 159,
-      "TSTM/Wind (not a tornado)": 39,
+      "TSTM/Wind (not a tornado)": 38,
       "N/A (no usable rating or geometry)": 1,
       "EF0 (no usable rating or geometry)": 1
     },
@@ -25,37 +25,37 @@
     ]
   },
   "flags": {
-    "tornadoes_kept": 1178,
+    "tornadoes_kept": 1186,
     "width_missing_or_zero": 61,
     "max_wind_missing_or_zero": 17,
-    "name_missing_or_junk": 251,
-    "single_segment_straight_line": 245,
+    "name_missing_or_junk": 250,
+    "single_segment_straight_line": 246,
     "state_unresolved": 0,
-    "playback_disabled_timing": 50,
+    "playback_disabled_timing": 51,
     "playback_disabled_reasons": {
       "implied speed over 120 mph": 5,
       "start and end time are identical": 20,
-      "duration over 3 hours": 20,
+      "duration over 3 hours": 21,
       "end time is before start time": 4,
       "implied speed under 5 mph": 1
     },
     "property_damage": "withheld: no documented units, ~98% missing/zero"
   },
-  "dat_line_records": 1384,
-  "dat_polygon_records": 806,
+  "dat_line_records": 1391,
+  "dat_polygon_records": 815,
   "efscale_counts_raw": {
-    "EF1": 596,
-    "EF0": 493,
+    "EF1": 602,
+    "EF0": 495,
     "EFU": 159,
     "EF2": 78,
-    "TSTM/Wind": 39,
+    "TSTM/Wind": 38,
     "EF3": 17,
     "EF4": 1,
     "N/A": 1
   },
   "outlines": {
-    "tornado_rated_polygons": 633,
-    "matched_to_a_track": 606,
+    "tornado_rated_polygons": 643,
+    "matched_to_a_track": 616,
     "unmatched": {
       "EF3": 3,
       "EF0": 18,
@@ -63,16 +63,16 @@
       "EF2": 2
     },
     "ambiguous_polygons_resolved_by_overlap": 23,
-    "tracks_with_outline": 247,
-    "tracks_total": 1178,
-    "share_with_outline": 0.21,
-    "tracks_with_outline_coverage_ge_0.8": 243
+    "tracks_with_outline": 251,
+    "tracks_total": 1186,
+    "share_with_outline": 0.212,
+    "tracks_with_outline_coverage_ge_0.8": 247
   },
   "warnings": {
     "tornado_warnings_in_archive": 3133,
-    "tornadoes_with_warning": 997,
+    "tornadoes_with_warning": 1005,
     "tornadoes_without_warning": 181,
-    "warned_after_tornado_began": 154,
+    "warned_after_tornado_began": 156,
     "median_lead_min_when_warned_first": 17.0,
     "max_lead_min": 59.0,
     "median_negative_lead_min": -4.0,
@@ -80,20 +80,20 @@
     "most_tornadoes_in_one_warning": 6
   },
   "final": {
-    "tornadoes": 1178,
+    "tornadoes": 1186,
     "by_ef": {
-      "EF0": 491,
-      "EF1": 591,
+      "EF0": 493,
+      "EF1": 597,
       "EF2": 78,
       "EF3": 17,
       "EF4": 1
     },
     "deaths": 15,
     "injuries": 232,
-    "playable": 1128,
+    "playable": 1135,
     "date_range_local": [
       "2026-01-08",
-      "2026-12-07"
+      "2026-12-10"
     ]
   }
 }
