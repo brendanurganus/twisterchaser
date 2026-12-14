@@ -1,11 +1,11 @@
 # Data cleaning report, 2026
 
-Source data fetched 2026-12-13T02:02:30Z.
+Source data fetched 2026-12-14T01:57:38Z.
 
 ## What went in and what came out
 
 - DAT track records pulled: **1392**
-- Rated tornadoes kept: **1187** EF0 493, EF1 598, EF2 78, EF3 17, EF4 1
+- Rated tornadoes kept: **1187** EF0 491, EF1 600, EF2 78, EF3 17, EF4 1
 - Deaths in kept records: 15, injuries: 232
 
 ## Removed
@@ -21,7 +21,7 @@ Source data fetched 2026-12-13T02:02:30Z.
 - Width missing or zero: 61 (shown as not recorded)
 - Peak wind missing or zero: 17
 - No usable name (label generated from nearest town): 250
-- Straight 2-point tracks: 246
+- Straight 2-point tracks: 244
 - Property damage: withheld: no documented units, ~98% missing/zero
 - **Playback disabled for unreliable timing: 51**
   - 5: implied speed over 120 mph
