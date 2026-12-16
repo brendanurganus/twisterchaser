@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "fetched_utc": "2026-12-15T07:44:26Z",
+  "fetched_utc": "2026-12-16T04:46:20Z",
   "filters": {
     "dropped_not_rated": {
       "EFU (unrated, removed by decision)": 159,
@@ -25,11 +25,11 @@
     ]
   },
   "flags": {
-    "tornadoes_kept": 1188,
+    "tornadoes_kept": 1193,
     "width_missing_or_zero": 61,
     "max_wind_missing_or_zero": 17,
-    "name_missing_or_junk": 250,
-    "single_segment_straight_line": 244,
+    "name_missing_or_junk": 251,
+    "single_segment_straight_line": 245,
     "state_unresolved": 0,
     "playback_disabled_timing": 51,
     "playback_disabled_reasons": {
@@ -41,11 +41,11 @@
     },
     "property_damage": "withheld: no documented units, ~98% missing/zero"
   },
-  "dat_line_records": 1393,
-  "dat_polygon_records": 815,
+  "dat_line_records": 1398,
+  "dat_polygon_records": 828,
   "efscale_counts_raw": {
-    "EF1": 605,
-    "EF0": 493,
+    "EF1": 608,
+    "EF0": 495,
     "EFU": 159,
     "EF2": 79,
     "TSTM/Wind": 38,
@@ -54,8 +54,8 @@
     "N/A": 1
   },
   "outlines": {
-    "tornado_rated_polygons": 643,
-    "matched_to_a_track": 616,
+    "tornado_rated_polygons": 656,
+    "matched_to_a_track": 629,
     "unmatched": {
       "EF3": 3,
       "EF0": 18,
@@ -63,37 +63,37 @@
       "EF2": 2
     },
     "ambiguous_polygons_resolved_by_overlap": 23,
-    "tracks_with_outline": 251,
-    "tracks_total": 1188,
-    "share_with_outline": 0.211,
-    "tracks_with_outline_coverage_ge_0.8": 247
+    "tracks_with_outline": 256,
+    "tracks_total": 1193,
+    "share_with_outline": 0.215,
+    "tracks_with_outline_coverage_ge_0.8": 252
   },
   "warnings": {
-    "tornado_warnings_in_archive": 3152,
-    "tornadoes_with_warning": 1006,
-    "tornadoes_without_warning": 182,
-    "warned_after_tornado_began": 156,
+    "tornado_warnings_in_archive": 3153,
+    "tornadoes_with_warning": 1010,
+    "tornadoes_without_warning": 183,
+    "warned_after_tornado_began": 157,
     "median_lead_min_when_warned_first": 17.0,
     "max_lead_min": 59.0,
     "median_negative_lead_min": -4.0,
-    "warnings_covering_multiple_tornadoes": 188,
+    "warnings_covering_multiple_tornadoes": 189,
     "most_tornadoes_in_one_warning": 6
   },
   "final": {
-    "tornadoes": 1188,
+    "tornadoes": 1193,
     "by_ef": {
-      "EF0": 491,
-      "EF1": 600,
+      "EF0": 493,
+      "EF1": 603,
       "EF2": 79,
       "EF3": 17,
       "EF4": 1
     },
     "deaths": 15,
     "injuries": 232,
-    "playable": 1137,
+    "playable": 1142,
     "date_range_local": [
       "2026-01-08",
-      "2026-12-10"
+      "2026-12-14"
     ]
   }
 }
