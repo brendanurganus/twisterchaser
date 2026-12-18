@@ -1,11 +1,11 @@
 # Data cleaning report, 2026
 
-Source data fetched 2026-12-17T16:39:12Z.
+Source data fetched 2026-12-18T16:18:28Z.
 
 ## What went in and what came out
 
-- DAT track records pulled: **1398**
-- Rated tornadoes kept: **1193** EF0 493, EF1 603, EF2 79, EF3 17, EF4 1
+- DAT track records pulled: **1399**
+- Rated tornadoes kept: **1194** EF0 494, EF1 603, EF2 79, EF3 17, EF4 1
 - Deaths in kept records: 15, injuries: 232
 
 ## Removed
@@ -33,14 +33,14 @@ Source data fetched 2026-12-17T16:39:12Z.
 ## Damage outlines
 
 - Tornado-rated outline polygons: 656, matched to a track: 629
-- Tracks with a real outline: **256 of 1193** (22%); 252 cover at least 80% of the track
+- Tracks with a real outline: **256 of 1194** (21%); 252 cover at least 80% of the track
 - Ambiguous polygons resolved by overlap: 23
 - Joined by geometry and date because DAT's `path_guid` key is mostly empty.
 
 ## Warnings
 
 - Tornado warnings in the archive: 3153
-- Tornadoes matched to a warning: **1010**; none: 183
+- Tornadoes matched to a warning: **1010**; none: 184
 - Warned after the tornado began (negative lead): 157
 - Median lead when warned first: 17.0 min (max 59.0)
 - Warnings covering more than one tornado: 189 (most: 6)
