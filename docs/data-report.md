@@ -1,6 +1,6 @@
 # Data cleaning report, 2026
 
-Source data fetched 2026-12-22T17:35:02Z.
+Source data fetched 2026-12-23T17:24:06Z.
 
 ## What went in and what came out
 
@@ -39,7 +39,7 @@ Source data fetched 2026-12-22T17:35:02Z.
 
 ## Warnings
 
-- Tornado warnings in the archive: 3153
+- Tornado warnings in the archive: 3211
 - Tornadoes matched to a warning: **1013**; none: 184
 - Warned after the tornado began (negative lead): 158
 - Median lead when warned first: 17.0 min (max 59.0)
