@@ -1,6 +1,6 @@
 # Data cleaning report, 2026
 
-Source data fetched 2026-12-27T16:58:54Z.
+Source data fetched 2026-12-28T20:51:04Z.
 
 ## What went in and what came out
 
@@ -18,9 +18,9 @@ Source data fetched 2026-12-27T16:58:54Z.
 
 ## Flagged but kept
 
-- Width missing or zero: 61 (shown as not recorded)
+- Width missing or zero: 58 (shown as not recorded)
 - Peak wind missing or zero: 17
-- No usable name (label generated from nearest town): 254
+- No usable name (label generated from nearest town): 242
 - Straight 2-point tracks: 249
 - Property damage: withheld: no documented units, ~98% missing/zero
 - **Playback disabled for unreliable timing: 53**

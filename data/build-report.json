@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "fetched_utc": "2026-12-27T16:58:54Z",
+  "fetched_utc": "2026-12-28T20:51:04Z",
   "filters": {
     "dropped_not_rated": {
       "EFU (unrated, removed by decision)": 157,
@@ -26,9 +26,9 @@
   },
   "flags": {
     "tornadoes_kept": 1202,
-    "width_missing_or_zero": 61,
+    "width_missing_or_zero": 58,
     "max_wind_missing_or_zero": 17,
-    "name_missing_or_junk": 254,
+    "name_missing_or_junk": 242,
     "single_segment_straight_line": 249,
     "state_unresolved": 0,
     "playback_disabled_timing": 53,
@@ -42,7 +42,7 @@
     "property_damage": "withheld: no documented units, ~98% missing/zero"
   },
   "dat_line_records": 1405,
-  "dat_polygon_records": 837,
+  "dat_polygon_records": 838,
   "efscale_counts_raw": {
     "EF1": 609,
     "EF0": 502,
