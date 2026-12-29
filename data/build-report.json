@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "fetched_utc": "2026-12-28T20:51:04Z",
+  "fetched_utc": "2026-12-29T18:05:56Z",
   "filters": {
     "dropped_not_rated": {
       "EFU (unrated, removed by decision)": 157,
@@ -25,7 +25,7 @@
     ]
   },
   "flags": {
-    "tornadoes_kept": 1202,
+    "tornadoes_kept": 1204,
     "width_missing_or_zero": 58,
     "max_wind_missing_or_zero": 17,
     "name_missing_or_junk": 242,
@@ -41,11 +41,11 @@
     },
     "property_damage": "withheld: no documented units, ~98% missing/zero"
   },
-  "dat_line_records": 1405,
-  "dat_polygon_records": 838,
+  "dat_line_records": 1407,
+  "dat_polygon_records": 839,
   "efscale_counts_raw": {
-    "EF1": 609,
-    "EF0": 502,
+    "EF1": 610,
+    "EF0": 503,
     "EFU": 157,
     "EF2": 79,
     "TSTM/Wind": 38,
@@ -54,43 +54,43 @@
     "N/A": 1
   },
   "outlines": {
-    "tornado_rated_polygons": 665,
+    "tornado_rated_polygons": 666,
     "matched_to_a_track": 638,
     "unmatched": {
       "EF3": 3,
       "EF0": 18,
       "EF1": 4,
-      "EF2": 2
+      "EF2": 3
     },
     "ambiguous_polygons_resolved_by_overlap": 23,
     "tracks_with_outline": 260,
-    "tracks_total": 1202,
+    "tracks_total": 1204,
     "share_with_outline": 0.216,
     "tracks_with_outline_coverage_ge_0.8": 256
   },
   "warnings": {
     "tornado_warnings_in_archive": 3225,
-    "tornadoes_with_warning": 1017,
+    "tornadoes_with_warning": 1019,
     "tornadoes_without_warning": 185,
     "warned_after_tornado_began": 160,
     "median_lead_min_when_warned_first": 17.0,
     "max_lead_min": 59.0,
     "median_negative_lead_min": -4.0,
-    "warnings_covering_multiple_tornadoes": 190,
+    "warnings_covering_multiple_tornadoes": 191,
     "most_tornadoes_in_one_warning": 6
   },
   "final": {
-    "tornadoes": 1202,
+    "tornadoes": 1204,
     "by_ef": {
-      "EF0": 500,
-      "EF1": 604,
+      "EF0": 501,
+      "EF1": 605,
       "EF2": 79,
       "EF3": 18,
       "EF4": 1
     },
     "deaths": 16,
     "injuries": 239,
-    "playable": 1149,
+    "playable": 1151,
     "date_range_local": [
       "2026-01-08",
       "2026-12-23"
