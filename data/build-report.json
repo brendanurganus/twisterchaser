@@ -1,9 +1,9 @@
 {
   "year": 2026,
-  "fetched_utc": "2026-12-29T18:05:56Z",
+  "fetched_utc": "2026-12-30T20:56:08Z",
   "filters": {
     "dropped_not_rated": {
-      "EFU (unrated, removed by decision)": 157,
+      "EFU (unrated, removed by decision)": 158,
       "TSTM/Wind (not a tornado)": 38,
       "N/A (no usable rating or geometry)": 1,
       "EF0 (no usable rating or geometry)": 1
@@ -41,12 +41,12 @@
     },
     "property_damage": "withheld: no documented units, ~98% missing/zero"
   },
-  "dat_line_records": 1407,
-  "dat_polygon_records": 839,
+  "dat_line_records": 1408,
+  "dat_polygon_records": 841,
   "efscale_counts_raw": {
-    "EF1": 610,
-    "EF0": 503,
-    "EFU": 157,
+    "EF1": 612,
+    "EF0": 501,
+    "EFU": 158,
     "EF2": 79,
     "TSTM/Wind": 38,
     "EF3": 18,
@@ -54,8 +54,8 @@
     "N/A": 1
   },
   "outlines": {
-    "tornado_rated_polygons": 666,
-    "matched_to_a_track": 638,
+    "tornado_rated_polygons": 668,
+    "matched_to_a_track": 640,
     "unmatched": {
       "EF3": 3,
       "EF0": 18,
@@ -82,8 +82,8 @@
   "final": {
     "tornadoes": 1204,
     "by_ef": {
-      "EF0": 501,
-      "EF1": 605,
+      "EF0": 499,
+      "EF1": 607,
       "EF2": 79,
       "EF3": 18,
       "EF4": 1
