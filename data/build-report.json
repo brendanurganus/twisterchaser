@@ -1,10 +1,10 @@
 {
   "year": 2026,
-  "fetched_utc": "2026-12-31T17:56:28Z",
+  "fetched_utc": "2027-01-01T18:16:34Z",
   "filters": {
     "dropped_not_rated": {
       "EFU (unrated, removed by decision)": 158,
-      "TSTM/Wind (not a tornado)": 38,
+      "TSTM/Wind (not a tornado)": 37,
       "N/A (no usable rating or geometry)": 1,
       "EF0 (no usable rating or geometry)": 1
     },
@@ -41,14 +41,14 @@
     },
     "property_damage": "withheld: no documented units, ~98% missing/zero"
   },
-  "dat_line_records": 1414,
+  "dat_line_records": 1413,
   "dat_polygon_records": 842,
   "efscale_counts_raw": {
     "EF1": 618,
     "EF0": 501,
     "EFU": 158,
     "EF2": 79,
-    "TSTM/Wind": 38,
+    "TSTM/Wind": 37,
     "EF3": 18,
     "EF4": 1,
     "N/A": 1
@@ -69,7 +69,7 @@
     "tracks_with_outline_coverage_ge_0.8": 256
   },
   "warnings": {
-    "tornado_warnings_in_archive": 3225,
+    "tornado_warnings_in_archive": 3234,
     "tornadoes_with_warning": 1025,
     "tornadoes_without_warning": 185,
     "warned_after_tornado_began": 161,

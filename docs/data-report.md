@@ -1,17 +1,17 @@
 # Data cleaning report, 2026
 
-Source data fetched 2026-12-31T17:56:28Z.
+Source data fetched 2027-01-01T18:16:34Z.
 
 ## What went in and what came out
 
-- DAT track records pulled: **1414**
+- DAT track records pulled: **1413**
 - Rated tornadoes kept: **1210** EF0 499, EF1 613, EF2 79, EF3 18, EF4 1
 - Deaths in kept records: 16, injuries: 239
 
 ## Removed
 
 - 158 x EFU (unrated, removed by decision)
-- 38 x TSTM/Wind (not a tornado)
+- 37 x TSTM/Wind (not a tornado)
 - 1 x N/A (no usable rating or geometry)
 - 1 x EF0 (no usable rating or geometry)
 - 6 x exact duplicate record
@@ -39,7 +39,7 @@ Source data fetched 2026-12-31T17:56:28Z.
 
 ## Warnings
 
-- Tornado warnings in the archive: 3225
+- Tornado warnings in the archive: 3234
 - Tornadoes matched to a warning: **1025**; none: 185
 - Warned after the tornado began (negative lead): 161
 - Median lead when warned first: 17.0 min (max 59.0)
